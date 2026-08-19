@@ -1,4 +1,4 @@
-# Bumby Wool Exploratory Data Analysis
+# KPI Exploratory Data Analysis
 
 ## About the Project
 
